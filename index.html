@@ -1,0 +1,1762 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strategic Project Lead, India — A 90-day plan · Harsh Jain Ashok</title>
+  <meta name="description" content="Notes from Harsh Jain Ashok on the Strategic Project Lead, India role at Scale AI.">
+  <meta name="author" content="Harsh Jain Ashok">
+
+  <meta property="og:title" content="Strategic Project Lead, India — A 90-day plan">
+  <meta property="og:description" content="Notes from Harsh Jain Ashok on Scale AI's SPL India role.">
+  <meta property="og:type" content="article">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@11/dist/motion.min.js"></script>
+
+  <style>
+    :root {
+      --bg-deep: #050a14;
+      --bg-1: #0a1929;
+      --bg-2: #0f2236;
+      --bg-3: #122a44;
+      --light: #f6f7f9;
+      --light-2: #ebedf1;
+      --ink: #0a1929;
+      --ink-soft: #344253;
+      --muted: #5a6b7d;
+      --muted-2: #8a9aac;
+      --line-dark: rgba(255, 255, 255, 0.08);
+      --line-dark-2: rgba(255, 255, 255, 0.16);
+      --line-light: #dfe3eb;
+      --accent: #14b8a6;
+      --accent-2: #0d9488;
+      --accent-glow: rgba(20, 184, 166, 0.35);
+      --success: #10b981;
+      --warning: #f59e0b;
+      --danger: #ef4444;
+
+      --serif: 'Fraunces', Georgia, serif;
+      --sans: 'Geist', system-ui, -apple-system, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+      --ease-snap: cubic-bezier(0.7, 0, 0.2, 1);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-weight: 400;
+      color: var(--ink);
+      background: var(--light);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* layout */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+    .narrow { max-width: 720px; }
+
+    /* typography */
+    h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; color: inherit; letter-spacing: -0.02em; font-optical-sizing: auto; margin: 0; }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.02; font-variation-settings: "opsz" 120; }
+    h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.1; font-variation-settings: "opsz" 60; margin-bottom: 0.6rem; }
+    h3 { font-size: 1.25rem; line-height: 1.3; font-variation-settings: "opsz" 28; font-weight: 500; margin-bottom: 0.5rem; }
+    p { font-size: 1.02rem; line-height: 1.7; margin: 1rem 0; }
+    p.lede { font-size: 1.2rem; line-height: 1.55; }
+    .eyebrow {
+      font-family: var(--sans); font-size: 0.74rem; font-weight: 500;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); display: inline-flex; align-items: center; gap: 0.6rem;
+    }
+    .eyebrow.dim { color: var(--muted); }
+    .eyebrow::before {
+      content: ''; width: 14px; height: 1px; background: currentColor;
+    }
+    code { font-family: var(--mono); font-size: 0.85em; background: rgba(10, 25, 41, 0.06); padding: 0.1em 0.4em; border-radius: 3px; }
+
+    /* ─── NAV ─── */
+    nav.topnav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(5, 10, 20, 0.72);
+      backdrop-filter: saturate(140%) blur(14px);
+      -webkit-backdrop-filter: saturate(140%) blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    nav.topnav .row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0.95rem 0; color: #cdd5e0;
+      font-family: var(--sans); font-size: 0.86rem;
+    }
+    nav.topnav .name { color: #fff; font-weight: 500; letter-spacing: -0.01em; font-size: 0.95rem; }
+    nav.topnav .links { display: none; gap: 1.8rem; }
+    nav.topnav .links a {
+      color: rgba(255, 255, 255, 0.62); text-decoration: none;
+      transition: color 0.35s var(--ease-spring); position: relative;
+    }
+    nav.topnav .links a:hover { color: #fff; }
+    nav.topnav .links a::after {
+      content: ''; position: absolute; left: 0; right: 0; bottom: -8px;
+      height: 1px; background: var(--accent);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform 0.45s var(--ease-spring);
+    }
+    nav.topnav .links a:hover::after { transform: scaleX(1); }
+    @media (min-width: 760px) { nav.topnav .links { display: flex; } }
+
+    /* ─── HERO ─── */
+    .hero {
+      background:
+        radial-gradient(ellipse 80% 60% at 20% 0%, rgba(20, 184, 166, 0.12), transparent 50%),
+        radial-gradient(ellipse 60% 50% at 80% 100%, rgba(20, 184, 166, 0.06), transparent 50%),
+        linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-1) 100%);
+      color: #fff;
+      padding: 5rem 0 6rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      /* hairline grid backdrop */
+      content: '';
+      position: absolute; inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 60px 60px;
+      mask-image: linear-gradient(180deg, rgba(0,0,0,0.5), transparent 70%);
+      -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,0.5), transparent 70%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (min-width: 980px) {
+      .hero-grid { grid-template-columns: 1.4fr 1fr; gap: 4rem; }
+    }
+    .hero h1 { color: #fff; font-weight: 300; }
+    .hero h1 em { font-style: italic; color: rgba(255, 255, 255, 0.7); font-weight: 300; }
+    .hero p.lede { color: rgba(255, 255, 255, 0.78); max-width: 36em; margin: 1.4rem 0 2rem; }
+    .hero .eyebrow { color: var(--accent); }
+    .hero .meta-line {
+      font-family: var(--sans); font-size: 0.84rem; color: rgba(255, 255, 255, 0.55);
+      margin-top: 2rem; padding-top: 1.4rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem;
+    }
+    .hero .meta-line a {
+      color: rgba(255, 255, 255, 0.85); text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+      transition: color 0.3s var(--ease-spring), border-color 0.3s var(--ease-spring);
+    }
+    .hero .meta-line a:hover { color: var(--accent); border-color: var(--accent); }
+
+    .ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.3rem; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.7rem;
+      font-family: var(--sans); font-size: 0.88rem; font-weight: 500;
+      padding: 0.78rem 0.78rem 0.78rem 1.3rem;
+      border-radius: 999px;
+      text-decoration: none;
+      letter-spacing: 0.005em;
+      transition: transform 0.4s var(--ease-spring), background 0.4s var(--ease-spring),
+                  color 0.4s var(--ease-spring), box-shadow 0.4s var(--ease-spring);
+      will-change: transform;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn .arrow-pill {
+      width: 28px; height: 28px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: transform 0.45s var(--ease-spring), background 0.4s var(--ease-spring);
+    }
+    .btn-primary {
+      background: var(--accent); color: var(--bg-deep);
+      box-shadow: 0 4px 24px -6px rgba(20, 184, 166, 0.5);
+    }
+    .btn-primary .arrow-pill { background: rgba(5, 10, 20, 0.12); color: var(--bg-deep); }
+    .btn-primary:hover { background: #2cdcc8; box-shadow: 0 10px 32px -6px rgba(20, 184, 166, 0.55); }
+    .btn-primary:hover .arrow-pill { transform: translate(3px, -1px) scale(1.05); background: rgba(5, 10, 20, 0.18); }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06); color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+    .btn-ghost .arrow-pill { background: rgba(255, 255, 255, 0.12); color: #fff; }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); border-color: rgba(255, 255, 255, 0.3); }
+    .btn-ghost:hover .arrow-pill { transform: translate(3px, -1px) scale(1.05); background: rgba(255, 255, 255, 0.2); }
+
+    /* ─── HERO CARD ─── */
+    .hero-card {
+      position: relative;
+      padding: 1.6rem;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 14px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.06) inset,
+        0 24px 60px -28px rgba(0, 0, 0, 0.6);
+    }
+    .hero-card .card-eyebrow {
+      font-family: var(--sans); font-size: 0.7rem; font-weight: 500;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--accent);
+      display: inline-flex; align-items: center; gap: 0.5rem;
+    }
+    .hero-card .status-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent), 0 0 0 0 var(--accent-glow);
+      animation: statusPulse 2.4s infinite var(--ease-out-expo);
+    }
+    @keyframes statusPulse {
+      0% { box-shadow: 0 0 8px var(--accent), 0 0 0 0 var(--accent-glow); }
+      70% { box-shadow: 0 0 8px var(--accent), 0 0 0 10px rgba(20, 184, 166, 0); }
+      100% { box-shadow: 0 0 8px var(--accent), 0 0 0 0 rgba(20, 184, 166, 0); }
+    }
+    .hero-card h3 {
+      font-family: var(--serif); color: #fff;
+      font-size: 1.4rem; font-weight: 400;
+      margin: 0.8rem 0 1rem;
+      letter-spacing: -0.015em;
+    }
+    .hero-card .card-divider {
+      height: 1px; background: rgba(255, 255, 255, 0.08);
+      margin: 1.2rem 0;
+    }
+    .hero-card .stat-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+      font-family: var(--sans);
+    }
+    .hero-card .stat .label {
+      font-size: 0.7rem; color: rgba(255, 255, 255, 0.5);
+      letter-spacing: 0.08em; text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
+    .hero-card .stat .value {
+      font-size: 1.0rem; color: #fff; font-weight: 500;
+      font-family: var(--serif); letter-spacing: -0.01em;
+      font-variation-settings: "opsz" 18;
+    }
+    .hero-card .stat .value small {
+      font-family: var(--sans); font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.5); font-weight: 400;
+      margin-left: 0.3rem; letter-spacing: 0.02em;
+    }
+
+    /* mini pipeline inside card */
+    .mini-pipe {
+      margin-top: 1rem;
+      position: relative;
+      padding: 0.9rem 0.6rem;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
+    }
+    .mini-pipe svg { width: 100%; height: 56px; display: block; }
+    .mini-pipe .label {
+      font-family: var(--mono); font-size: 0.66rem;
+      color: rgba(255, 255, 255, 0.4);
+      letter-spacing: 0.08em; text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    /* ─── SCOPE STRIP (between hero and §1) ─── */
+    .scope-strip {
+      background: linear-gradient(180deg, var(--bg-1), var(--bg-1));
+      padding: 2.4rem 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      color: rgba(255, 255, 255, 0.72);
+    }
+    .scope-strip .strip-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+    .scope-strip .strip-eyebrow {
+      font-family: var(--sans);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.7rem;
+    }
+    .scope-strip strong { color: #fff; font-weight: 500; }
+    .scope-strip em { color: rgba(255, 255, 255, 0.85); font-style: normal; border-bottom: 1px dotted rgba(255, 255, 255, 0.3); padding-bottom: 1px; }
+    @media (max-width: 600px) {
+      .scope-strip { padding: 2rem 1.25rem; }
+      .scope-strip .strip-inner { font-size: 0.9rem; }
+    }
+
+    /* ─── SECTIONS (light) ─── */
+    section {
+      padding: 7rem 0;
+      position: relative;
+    }
+    section.dark {
+      background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
+      color: rgba(255, 255, 255, 0.85);
+    }
+    section.dark h2 { color: #fff; }
+    section.dark h3 { color: #fff; }
+    section.dark .eyebrow { color: var(--accent); }
+    section.dark p { color: rgba(255, 255, 255, 0.72); }
+
+    /* section header pattern */
+    .sec-head { max-width: 720px; margin: 0 auto 3.5rem; text-align: left; padding: 0 1.5rem; }
+    .sec-head h2 { margin-top: 0.7rem; }
+    .sec-head p { font-size: 1.1rem; line-height: 1.6; margin: 1rem 0 0; }
+
+    /* ─── ANIMATED PIPELINE (§1) ─── */
+    .pipeline-stage-card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0.01));
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 12px;
+      padding: 1.25rem;
+      transition:
+        transform 0.5s var(--ease-spring),
+        border-color 0.5s var(--ease-spring),
+        background 0.5s var(--ease-spring);
+    }
+    .pipeline-stage-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(20, 184, 166, 0.4);
+      background: linear-gradient(180deg, rgba(20, 184, 166, 0.04), rgba(20, 184, 166, 0.01));
+    }
+    .pipeline-stage-card .num {
+      font-family: var(--mono); font-size: 0.72rem; color: var(--accent);
+      letter-spacing: 0.08em; margin-bottom: 0.5rem;
+    }
+    .pipeline-stage-card h4 {
+      font-family: var(--serif); font-weight: 500; font-size: 1.15rem;
+      color: #fff; margin: 0 0 0.5rem;
+      font-variation-settings: "opsz" 22;
+    }
+    .pipeline-stage-card p {
+      font-size: 0.92rem; line-height: 1.55; margin: 0;
+      color: rgba(255, 255, 255, 0.62);
+    }
+
+    .pipeline-fig {
+      position: relative;
+      margin: 0 -1rem 2.5rem;
+      padding: 2rem 0 1rem;
+    }
+    .pipeline-svg { width: 100%; height: 220px; display: block; }
+    @media (max-width: 760px) { .pipeline-svg { height: 380px; } }
+
+    .pipe-node-bg {
+      fill: rgba(20, 184, 166, 0);
+      transition: fill 0.6s var(--ease-spring);
+    }
+    .pipe-node.is-active .pipe-node-bg {
+      fill: rgba(20, 184, 166, 0.18);
+    }
+    .pipe-node-ring {
+      fill: var(--bg-1);
+      stroke: rgba(255, 255, 255, 0.2);
+      stroke-width: 1.5;
+      transition: stroke 0.5s var(--ease-spring), stroke-width 0.5s var(--ease-spring);
+    }
+    .pipe-node.is-active .pipe-node-ring {
+      stroke: var(--accent);
+      stroke-width: 2;
+    }
+    .pipe-node-icon {
+      fill: rgba(255, 255, 255, 0.4);
+      transition: fill 0.5s var(--ease-spring);
+    }
+    .pipe-node.is-active .pipe-node-icon {
+      fill: var(--accent);
+    }
+    .pipe-node-label {
+      font-family: var(--sans); font-size: 12px; font-weight: 500;
+      fill: rgba(255, 255, 255, 0.85);
+      letter-spacing: 0.01em;
+      transition: fill 0.5s var(--ease-spring);
+    }
+    .pipe-node.is-active .pipe-node-label { fill: #fff; }
+    .pipe-node-sub {
+      font-family: var(--mono); font-size: 10px;
+      fill: rgba(255, 255, 255, 0.42);
+      letter-spacing: 0.04em;
+    }
+
+    .pipe-rail-base { stroke: rgba(255, 255, 255, 0.08); stroke-width: 1.5; fill: none; }
+    .pipe-rail-flow {
+      stroke: url(#railGrad);
+      stroke-width: 1.8;
+      fill: none;
+      stroke-dasharray: 80 1100;
+      animation: railFlow 6s linear infinite;
+    }
+    @keyframes railFlow {
+      from { stroke-dashoffset: 1180; }
+      to { stroke-dashoffset: 0; }
+    }
+    .pipe-pulse {
+      fill: var(--accent);
+      filter: drop-shadow(0 0 8px var(--accent)) drop-shadow(0 0 16px rgba(20, 184, 166, 0.4));
+    }
+
+    .stages-grid {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    @media (min-width: 600px) { .stages-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 920px) { .stages-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    /* ─── ANIMATED COMPLIANCE FLOW (§2) ─── */
+    .comp-fig {
+      margin: 0 -1rem 2.5rem;
+      padding: 2rem 0 1rem;
+    }
+    .comp-svg { width: 100%; height: 220px; display: block; }
+    @media (max-width: 760px) { .comp-svg { height: 280px; } }
+
+    .comp-node-ring {
+      fill: var(--bg-1);
+      stroke: rgba(255, 255, 255, 0.18);
+      stroke-width: 1.4;
+    }
+    .comp-node-label {
+      font-family: var(--sans); font-size: 12px; font-weight: 500;
+      fill: rgba(255, 255, 255, 0.85);
+    }
+    .comp-node-sub {
+      font-family: var(--mono); font-size: 10px;
+      fill: rgba(255, 255, 255, 0.45);
+    }
+    .comp-gate-line { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 4; opacity: 0.7; }
+    .comp-gate-label {
+      font-family: var(--sans); font-size: 10px; font-weight: 600;
+      fill: var(--accent); letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    .comp-item.phi {
+      fill: var(--danger);
+      filter: drop-shadow(0 0 6px rgba(239, 68, 68, 0.6));
+    }
+    .comp-item.safe {
+      fill: var(--success);
+      filter: drop-shadow(0 0 6px rgba(16, 185, 129, 0.6));
+    }
+    .comp-rail { stroke: rgba(255, 255, 255, 0.08); stroke-width: 1.5; fill: none; }
+
+    .rule-grid {
+      display: grid; grid-template-columns: 1fr; gap: 1rem;
+      max-width: 920px; margin: 1rem auto 0;
+    }
+    @media (min-width: 700px) { .rule-grid { grid-template-columns: 1fr 1fr; } }
+    .rule-card {
+      padding: 1.25rem 1.4rem;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      transition: transform 0.5s var(--ease-spring), border-color 0.5s var(--ease-spring);
+    }
+    .rule-card:hover { transform: translateY(-2px); border-color: rgba(20, 184, 166, 0.3); }
+    .rule-card .rnum {
+      font-family: var(--mono); font-size: 0.72rem; color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+    .rule-card h4 {
+      font-family: var(--serif); font-size: 1.05rem; font-weight: 500;
+      color: #fff; margin: 0.4rem 0 0.5rem;
+    }
+    .rule-card p {
+      margin: 0; font-size: 0.93rem; line-height: 1.55;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    /* ─── ARTIFACT (§3) - LIGHT SECTION ─── */
+    .artifact-section { background: var(--light); }
+    .artifact-section h2 { color: var(--ink); }
+    .artifact-section h3 { color: var(--ink); }
+    .artifact-section p { color: var(--ink-soft); }
+    .artifact-section .eyebrow { color: var(--accent-2); }
+
+    .loom-wrap {
+      max-width: 920px; margin: 0 auto 3rem;
+      padding: 8px;
+      background: linear-gradient(180deg, rgba(10, 25, 41, 0.04), rgba(10, 25, 41, 0.015));
+      border: 1px solid rgba(10, 25, 41, 0.08);
+      border-radius: 16px;
+      box-shadow: 0 30px 70px -28px rgba(10, 25, 41, 0.22);
+    }
+    .loom-frame {
+      position: relative; padding-bottom: 56.25%; height: 0;
+      border-radius: 10px; overflow: hidden; background: #000;
+    }
+    .loom-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    /* QA workflow animation */
+    .qa-fig {
+      margin: 3rem 0;
+      padding: 2rem 0.5rem 1.25rem;
+      background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      box-shadow: 0 30px 60px -28px rgba(10, 25, 41, 0.5);
+      overflow: hidden;
+    }
+    .qa-svg { width: 100%; height: 320px; display: block; }
+    @media (max-width: 760px) { .qa-svg { height: 460px; } }
+    .qa-figcap {
+      text-align: center;
+      font-family: var(--sans); font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.5);
+      letter-spacing: 0.04em;
+      margin-top: 0.4rem;
+    }
+
+    .qa-node-ring {
+      fill: rgba(255, 255, 255, 0.03);
+      stroke: rgba(255, 255, 255, 0.18);
+      stroke-width: 1.3;
+      transition: all 0.5s var(--ease-spring);
+    }
+    .qa-node.is-active .qa-node-ring {
+      fill: rgba(20, 184, 166, 0.10);
+      stroke: var(--accent);
+      stroke-width: 1.8;
+      filter: drop-shadow(0 0 16px var(--accent-glow));
+    }
+    .qa-node-title {
+      font-family: var(--sans); font-size: 11.5px; font-weight: 600;
+      letter-spacing: 0.04em;
+      fill: rgba(255, 255, 255, 0.9);
+    }
+    .qa-node-sub {
+      font-family: var(--mono); font-size: 9.5px;
+      fill: rgba(255, 255, 255, 0.5);
+    }
+    .qa-rail-base { stroke: rgba(255, 255, 255, 0.12); stroke-width: 1.3; fill: none; }
+    .qa-rail-flow {
+      stroke: url(#qaFlow);
+      stroke-width: 1.5;
+      fill: none;
+      stroke-dasharray: 50 600;
+      animation: qaFlow 5.5s linear infinite;
+    }
+    @keyframes qaFlow {
+      from { stroke-dashoffset: 650; }
+      to { stroke-dashoffset: 0; }
+    }
+    .qa-item { transition: fill 0.5s var(--ease-spring); }
+    .qa-item.neutral { fill: rgba(255, 255, 255, 0.7); filter: drop-shadow(0 0 4px rgba(255,255,255,0.4)); }
+    .qa-item.clean { fill: var(--success); filter: drop-shadow(0 0 8px rgba(16,185,129,0.7)); }
+    .qa-item.review { fill: var(--warning); filter: drop-shadow(0 0 8px rgba(245,158,11,0.7)); }
+    .qa-item.reject { fill: var(--danger); filter: drop-shadow(0 0 8px rgba(239,68,68,0.7)); }
+    .qa-route-label {
+      font-family: var(--sans); font-size: 10.5px; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .qa-route-label.clean { fill: var(--success); }
+    .qa-route-label.review { fill: var(--warning); }
+    .qa-route-label.reject { fill: var(--danger); }
+    .qa-route-count {
+      font-family: var(--mono); font-size: 13px; font-weight: 500;
+      fill: rgba(255, 255, 255, 0.9);
+    }
+
+    /* DPO TABLE */
+    .dpo-table {
+      width: 100%; border-collapse: collapse;
+      background: #fff; border: 1px solid var(--line-light);
+      border-radius: 10px; overflow: hidden;
+      box-shadow: 0 20px 50px -28px rgba(10, 25, 41, 0.15);
+      font-family: var(--sans); font-size: 0.94rem;
+    }
+    .dpo-table thead th {
+      background: #f9fafb;
+      padding: 0.85rem 1.1rem;
+      font-size: 0.74rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--muted); text-align: left;
+      border-bottom: 1px solid var(--line-light);
+    }
+    .dpo-table tbody td {
+      padding: 0.85rem 1.1rem;
+      color: var(--ink-soft);
+      border-bottom: 1px solid var(--line-light);
+    }
+    .dpo-table tbody tr:last-child td { border-bottom: none; }
+    .dpo-table tbody td.num { text-align: right; font-family: var(--mono); font-size: 0.92rem; color: var(--ink); }
+    .dpo-table tr.total td { background: #f9fafb; font-weight: 600; color: var(--ink); }
+
+    /* SIDE BY SIDE EXAMPLES */
+    .examples-grid {
+      display: grid; grid-template-columns: 1fr; gap: 1.25rem;
+      margin: 2rem 0;
+    }
+    .example-card {
+      background: #fff;
+      border: 1px solid var(--line-light);
+      border-radius: 12px;
+      padding: 1.4rem 1.5rem;
+      transition: transform 0.5s var(--ease-spring), box-shadow 0.5s var(--ease-spring);
+    }
+    .example-card:hover { transform: translateY(-3px); box-shadow: 0 20px 50px -22px rgba(10, 25, 41, 0.18); }
+    .example-card .ex-tag {
+      font-family: var(--sans); font-size: 0.7rem; font-weight: 500;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--accent-2);
+      margin-bottom: 0.5rem;
+    }
+    .example-card .ex-case {
+      font-family: var(--serif); font-style: italic;
+      font-size: 0.96rem; line-height: 1.5;
+      color: var(--muted);
+      margin: 0 0 1rem;
+    }
+    .compare-cards {
+      display: grid; grid-template-columns: 1fr; gap: 0.8rem;
+    }
+    @media (min-width: 600px) { .compare-cards { grid-template-columns: 1fr 1fr; } }
+    .compare-card {
+      padding: 1rem 1.1rem;
+      background: #f8fafc;
+      border: 1px solid var(--line-light);
+      border-radius: 8px;
+    }
+    .compare-card.is-dpo { background: #fff; border-color: var(--accent); }
+    .compare-card .label {
+      font-family: var(--sans); font-size: 0.68rem; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 0.5rem;
+    }
+    .compare-card.is-dpo .label { color: var(--accent-2); }
+    .compare-card p {
+      font-size: 0.92rem; line-height: 1.55; margin: 0;
+      color: var(--ink-soft);
+    }
+    .ex-verdict {
+      font-family: var(--sans); font-size: 0.78rem;
+      color: var(--muted); margin-top: 0.8rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* POSTMORTEM */
+    .postmortem {
+      margin: 2.5rem 0;
+      padding: 1.5rem 1.75rem;
+      background: rgba(20, 184, 166, 0.05);
+      border-left: 3px solid var(--accent-2);
+      border-radius: 4px;
+    }
+    .postmortem p { margin: 0.6rem 0; }
+    .postmortem ul { margin: 0.7rem 0; padding-left: 1.2rem; }
+    .postmortem ul li { margin: 0.45rem 0; font-size: 0.96rem; line-height: 1.55; color: var(--ink-soft); }
+    .postmortem strong { color: var(--ink); font-weight: 600; }
+
+    /* ─── ECONOMICS ─── */
+    .econ-stats {
+      display: grid; grid-template-columns: 1fr; gap: 1rem;
+      margin: 0 auto 2.5rem; max-width: 920px;
+    }
+    @media (min-width: 720px) { .econ-stats { grid-template-columns: repeat(3, 1fr); } }
+    .stat-card {
+      padding: 1.5rem 1.5rem;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      transition: transform 0.5s var(--ease-spring), border-color 0.5s var(--ease-spring);
+    }
+    .stat-card:hover { transform: translateY(-3px); border-color: rgba(20, 184, 166, 0.4); }
+    .stat-card .stat-label {
+      font-family: var(--sans); font-size: 0.72rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.5);
+    }
+    .stat-card .stat-value {
+      font-family: var(--serif); font-weight: 400;
+      font-size: 2.2rem; line-height: 1.05;
+      color: #fff;
+      letter-spacing: -0.02em;
+      margin: 0.5rem 0 0.3rem;
+      font-variation-settings: "opsz" 60;
+    }
+    .stat-card .stat-value small {
+      font-family: var(--sans); font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.55); font-weight: 400;
+      margin-left: 0.2rem;
+    }
+    .stat-card .stat-foot {
+      font-family: var(--sans); font-size: 0.82rem; line-height: 1.5;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    .chart-card {
+      max-width: 920px; margin: 0 auto;
+      padding: 1.5rem 1.5rem 1.25rem;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+    }
+    .chart-title {
+      font-family: var(--sans); font-size: 0.78rem; font-weight: 500;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 1rem;
+    }
+    .chart-canvas { position: relative; height: 280px; }
+    .chart-foot {
+      font-family: var(--sans); font-size: 0.78rem; line-height: 1.55;
+      color: rgba(255, 255, 255, 0.45);
+      margin-top: 0.9rem;
+    }
+
+    /* ─── TIMELINE (§5) ─── */
+    .timeline-cards {
+      display: grid; grid-template-columns: 1fr; gap: 1.25rem;
+      margin: 2rem 0;
+    }
+    @media (min-width: 880px) { .timeline-cards { grid-template-columns: repeat(3, 1fr); } }
+    .tl-card {
+      padding: 1.7rem 1.6rem;
+      background: #fff;
+      border: 1px solid var(--line-light);
+      border-radius: 14px;
+      position: relative;
+      transition: transform 0.5s var(--ease-spring), box-shadow 0.5s var(--ease-spring);
+    }
+    .tl-card:hover { transform: translateY(-4px); box-shadow: 0 24px 60px -28px rgba(10, 25, 41, 0.22); }
+    .tl-card .tl-mark {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-family: var(--mono); font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      color: var(--accent-2);
+      margin-bottom: 0.5rem;
+    }
+    .tl-card .tl-mark::before {
+      content: ''; width: 8px; height: 8px; border-radius: 50%;
+      background: var(--accent-2);
+    }
+    .tl-card h3 {
+      font-family: var(--serif); font-size: 1.2rem; font-weight: 500;
+      color: var(--ink); margin: 0 0 0.7rem;
+      font-variation-settings: "opsz" 22;
+    }
+    .tl-card p { margin: 0; font-size: 0.95rem; line-height: 1.55; color: var(--ink-soft); }
+
+    .closing {
+      max-width: 720px; margin: 3rem auto 0;
+      padding: 1.6rem 1.8rem;
+      background: #f0f4f8;
+      border-left: 3px solid var(--accent-2);
+      border-radius: 4px;
+    }
+    .closing p { margin: 0.5rem 0; font-size: 1.0rem; line-height: 1.65; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: linear-gradient(180deg, var(--bg-1), var(--bg-deep));
+      color: #fff;
+      padding: 5rem 0 3rem;
+    }
+    footer .eyebrow { color: var(--accent); }
+    footer h2 {
+      color: #fff;
+      font-weight: 300;
+      margin: 1rem 0 1.5rem;
+    }
+    footer h2 em { font-style: italic; color: rgba(255, 255, 255, 0.7); }
+    footer .contact-row {
+      display: flex; flex-wrap: wrap; gap: 0.6rem 2rem;
+      font-family: var(--sans); font-size: 0.95rem;
+      margin: 1.5rem 0 0;
+    }
+    footer .contact-row a {
+      color: #fff; text-decoration: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 2px;
+      transition: color 0.3s, border-color 0.3s;
+    }
+    footer .contact-row a:hover { color: var(--accent); border-color: var(--accent); }
+    footer .availability {
+      color: rgba(255, 255, 255, 0.5);
+      font-family: var(--sans); font-size: 0.92rem;
+    }
+    footer .footer-meta {
+      font-family: var(--sans); font-size: 0.78rem; line-height: 1.6;
+      color: rgba(255, 255, 255, 0.4);
+      margin-top: 3rem; padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      max-width: 720px;
+    }
+
+    /* ─── REVEAL ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      filter: blur(6px);
+      transition:
+        opacity 1.0s var(--ease-out-expo),
+        transform 1.0s var(--ease-out-expo),
+        filter 1.0s var(--ease-out-expo);
+      will-change: transform, opacity, filter;
+    }
+    .reveal.is-visible { opacity: 1; transform: none; filter: blur(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal { opacity: 1 !important; transform: none !important; filter: none !important; }
+      .pipe-pulse, .qa-item, .comp-item { display: none !important; }
+      .pipe-rail-flow, .qa-rail-flow { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="topnav">
+    <div class="container row">
+      <div class="name">Harsh Jain Ashok</div>
+      <div class="links">
+        <a href="#pipeline">Pipeline</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#artifact">What I built</a>
+        <a href="#economics">Economics</a>
+        <a href="#plan">90 days</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Left: text -->
+        <div>
+          <div class="eyebrow reveal">Strategic Project Lead · India</div>
+          <h1 class="reveal" style="margin-top: 1.2rem;">
+            A 90-day plan for the<br>
+            <em>Strategic Project Lead, India</em><br>
+            role at Scale AI.
+          </h1>
+          <p class="lede reveal">
+            How I'd approach the role from week one — the shape of a clinical
+            RLHF pipeline, the compliance layer underneath, and a small working
+            artifact to make the ideas concrete.
+          </p>
+          <div class="ctas reveal">
+            <a class="btn btn-primary" href="#artifact">
+              Watch the walkthrough
+              <span class="arrow-pill" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M2 8L8 2M8 2H3.5M8 2V6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a class="btn btn-ghost" href="#pipeline">
+              Read the notes
+              <span class="arrow-pill" aria-hidden="true">
+                <svg width="11" height="11" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M2 5H8M8 5L5 2M8 5L5 8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+          <div class="meta-line reveal">
+            <span>Harsh Jain Ashok</span>
+            <span>·</span>
+            <a href="mailto:harsh_ashok@pg26.mesaschool.co">harsh_ashok@pg26.mesaschool.co</a>
+            <span>·</span>
+            <a href="https://www.linkedin.com/in/harshjainashok/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+
+        <!-- Right: hero card -->
+        <div class="reveal">
+          <div class="hero-card">
+            <div class="card-eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              Open to · SPL, India
+            </div>
+            <h3>A working artifact — built to think through the role end-to-end.</h3>
+
+            <div class="card-divider"></div>
+
+            <div class="stat-grid">
+              <div class="stat">
+                <div class="label">Pipeline</div>
+                <div class="value">6 stages</div>
+              </div>
+              <div class="stat">
+                <div class="label">Dataset</div>
+                <div class="value">150 pairs</div>
+              </div>
+              <div class="stat">
+                <div class="label">Live workflow</div>
+                <div class="value">8 nodes</div>
+              </div>
+              <div class="stat">
+                <div class="label">Walkthrough</div>
+                <div class="value">~3 min</div>
+              </div>
+            </div>
+
+            <div class="mini-pipe">
+              <div class="label">Live · 6-stage pipeline preview</div>
+              <svg viewBox="0 0 320 40" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="miniRailGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="rgba(20, 184, 166, 0)"/>
+                    <stop offset="50%" stop-color="rgba(20, 184, 166, 1)"/>
+                    <stop offset="100%" stop-color="rgba(20, 184, 166, 0)"/>
+                  </linearGradient>
+                </defs>
+                <line x1="20" y1="20" x2="300" y2="20" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <line class="pipe-rail-flow" x1="20" y1="20" x2="300" y2="20" stroke-width="1"/>
+                <g class="mini-stage" data-mini-idx="0"><circle class="mini-circ" cx="30" cy="20" r="5"/></g>
+                <g class="mini-stage" data-mini-idx="1"><circle class="mini-circ" cx="84" cy="20" r="5"/></g>
+                <g class="mini-stage" data-mini-idx="2"><circle class="mini-circ" cx="138" cy="20" r="5"/></g>
+                <g class="mini-stage" data-mini-idx="3"><circle class="mini-circ" cx="192" cy="20" r="5"/></g>
+                <g class="mini-stage" data-mini-idx="4"><circle class="mini-circ" cx="246" cy="20" r="5"/></g>
+                <g class="mini-stage" data-mini-idx="5"><circle class="mini-circ" cx="300" cy="20" r="5"/></g>
+                <style>
+                  .mini-circ { fill: rgba(255,255,255,0.12); transition: fill 0.5s var(--ease-spring); }
+                  .mini-stage.is-active .mini-circ { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent-glow)); }
+                </style>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- SCOPE STRIP -->
+  <aside class="scope-strip">
+    <div class="strip-inner reveal">
+      <div class="strip-eyebrow">A note on scope</div>
+      <p style="margin: 0;">
+        <strong>Healthcare is the worked example throughout</strong> — Mayo is an existing Scale client,
+        DPDPA 2023 is operationally meaningful, and India has a real cost advantage on clinical labellers.
+        The same operational shape — tiered contractors, three-axis rubric, QA layer — adapts to
+        <em>legal</em>, <em>scientific</em>, or <em>defense</em> work.
+      </p>
+    </div>
+  </aside>
+
+  <!-- §1 — PIPELINE -->
+  <section id="pipeline" class="dark">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="eyebrow">§ 01 — Pipeline</div>
+        <h2>The pipeline, end to end.</h2>
+        <p>Engineering owns the implementation. The SPL role is to own throughput, quality, and delivery timelines across all six stages. The notes below are how I read the operational shape of the loop — where the handoffs sit, where the SLA pressure lands, and what an SPL would be measured on at each stage.</p>
+      </div>
+
+      <figure class="pipeline-fig reveal">
+        <svg class="pipeline-svg" viewBox="0 0 1100 220" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="Six-stage RLHF pipeline">
+          <defs>
+            <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(20, 184, 166, 0)"/>
+              <stop offset="50%" stop-color="rgba(20, 184, 166, 1)"/>
+              <stop offset="100%" stop-color="rgba(20, 184, 166, 0)"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Rails -->
+          <line class="pipe-rail-base" x1="75" y1="110" x2="1025" y2="110"/>
+          <line class="pipe-rail-flow" x1="75" y1="110" x2="1025" y2="110"/>
+
+          <!-- 6 nodes -->
+          <g class="pipe-node" data-idx="0" transform="translate(75, 110)">
+            <circle class="pipe-node-bg" r="40"/>
+            <circle class="pipe-node-ring" r="30"/>
+            <circle class="pipe-node-icon" r="6"/>
+            <text class="pipe-node-label" x="0" y="62" text-anchor="middle">Source</text>
+            <text class="pipe-node-sub" x="0" y="80" text-anchor="middle">MIMIC + India</text>
+          </g>
+          <g class="pipe-node" data-idx="1" transform="translate(265, 110)">
+            <circle class="pipe-node-bg" r="40"/>
+            <circle class="pipe-node-ring" r="30"/>
+            <circle class="pipe-node-icon" r="6"/>
+            <text class="pipe-node-label" x="0" y="62" text-anchor="middle">Label</text>
+            <text class="pipe-node-sub" x="0" y="80" text-anchor="middle">T1 / T2 / T3</text>
+          </g>
+          <g class="pipe-node" data-idx="2" transform="translate(455, 110)">
+            <circle class="pipe-node-bg" r="40"/>
+            <circle class="pipe-node-ring" r="30"/>
+            <circle class="pipe-node-icon" r="6"/>
+            <text class="pipe-node-label" x="0" y="62" text-anchor="middle">Reward</text>
+            <text class="pipe-node-sub" x="0" y="80" text-anchor="middle">Three axes</text>
+          </g>
+          <g class="pipe-node" data-idx="3" transform="translate(645, 110)">
+            <circle class="pipe-node-bg" r="40"/>
+            <circle class="pipe-node-ring" r="30"/>
+            <circle class="pipe-node-icon" r="6"/>
+            <text class="pipe-node-label" x="0" y="62" text-anchor="middle">Tune</text>
+            <text class="pipe-node-sub" x="0" y="80" text-anchor="middle">DPO via QLoRA</text>
+          </g>
+          <g class="pipe-node" data-idx="4" transform="translate(835, 110)">
+            <circle class="pipe-node-bg" r="40"/>
+            <circle class="pipe-node-ring" r="30"/>
+            <circle class="pipe-node-icon" r="6"/>
+            <text class="pipe-node-label" x="0" y="62" text-anchor="middle">Eval</text>
+            <text class="pipe-node-sub" x="0" y="80" text-anchor="middle">3-layer harness</text>
+          </g>
+          <g class="pipe-node" data-idx="5" transform="translate(1025, 110)">
+            <circle class="pipe-node-bg" r="40"/>
+            <circle class="pipe-node-ring" r="30"/>
+            <circle class="pipe-node-icon" r="6"/>
+            <text class="pipe-node-label" x="0" y="62" text-anchor="middle">Ship</text>
+            <text class="pipe-node-sub" x="0" y="80" text-anchor="middle">Adapter + report</text>
+          </g>
+
+          <!-- Moving pulse -->
+          <circle class="pipe-pulse" id="pipePulse" r="6" cx="75" cy="110"/>
+        </svg>
+      </figure>
+
+      <div class="stages-grid reveal">
+        <div class="pipeline-stage-card">
+          <div class="num">01 · SOURCE</div>
+          <h4>Mixed dataset, deliberately</h4>
+          <p>MIMIC-IV plus India-specific synthetic vignettes, plus prompt fan-out across seven specialties. Pure synthetic drifts US-default; pure real-world carries compliance overhead.</p>
+        </div>
+        <div class="pipeline-stage-card">
+          <div class="num">02 · LABEL</div>
+          <h4>Three tiers, 70 / 25 / 5</h4>
+          <p>T1 (MBBS / final-year) for bulk, T2 (PG trainees) for calibration, T3 (board-certified) for escalations and gold-set creation.</p>
+        </div>
+        <div class="pipeline-stage-card">
+          <div class="num">03 · REWARD</div>
+          <h4>Three-axis rubric</h4>
+          <p>Hedging, India-context grounding, citation. Each scored 1–5, with weights tuned per client deployment so the same rubric serves Mayo Clinic and a vernacular Hindi pod.</p>
+        </div>
+        <div class="pipeline-stage-card">
+          <div class="num">04 · TUNE</div>
+          <h4>DPO via QLoRA</h4>
+          <p>Simpler operationally than PPO; the tradeoff is less recovery from off-distribution preferences. For a fresh pod with a fresh client, simpler wins.</p>
+        </div>
+        <div class="pipeline-stage-card">
+          <div class="num">05 · EVAL</div>
+          <h4>Three-layer harness</h4>
+          <p>Pairwise win-rate with an LLM judge; behavioural rubric grid sliced by specialty × setting; human spot-check on 2% with structured disagreement capture.</p>
+        </div>
+        <div class="pipeline-stage-card">
+          <div class="num">06 · SHIP</div>
+          <h4>Adapter + full report</h4>
+          <p>Per batch: LoRA weights, eval report, per-axis confusion table, sample side-by-sides. The SLA is the discipline that forces throughput design upstream.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- §2 — COMPLIANCE -->
+  <section id="compliance" class="dark">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="eyebrow">§ 02 — Compliance</div>
+        <h2>The compliance layer underneath.</h2>
+        <p>Clinical data is regulated data. The pod sits in the Significant Data Fiduciary bracket under DPDPA 2023, with HIPAA-equivalent obligations for US-origin engagements. The diagram below shows the rule that matters most: PHI never reaches a Tier 1 labeller.</p>
+      </div>
+
+      <figure class="comp-fig reveal">
+        <svg class="comp-svg" viewBox="0 0 1100 220" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="PHI de-identification flow">
+          <!-- Rail -->
+          <line class="comp-rail" x1="80" y1="110" x2="1020" y2="110"/>
+
+          <!-- Gate -->
+          <line class="comp-gate-line" x1="470" y1="50" x2="470" y2="170"/>
+          <text class="comp-gate-label" x="470" y="38" text-anchor="middle">PHI Gate</text>
+
+          <!-- Nodes -->
+          <g transform="translate(80, 110)">
+            <circle class="comp-node-ring" r="32"/>
+            <text class="comp-node-label" x="0" y="62" text-anchor="middle">Raw input</text>
+            <text class="comp-node-sub" x="0" y="78" text-anchor="middle">PHI-bearing</text>
+          </g>
+          <g transform="translate(330, 110)">
+            <circle class="comp-node-ring" r="32" style="stroke: var(--accent); stroke-width: 1.6;"/>
+            <text class="comp-node-label" x="0" y="62" text-anchor="middle">De-identify</text>
+            <text class="comp-node-sub" x="0" y="78" text-anchor="middle">§164.514</text>
+          </g>
+          <g transform="translate(610, 110)">
+            <circle class="comp-node-ring" r="32"/>
+            <text class="comp-node-label" x="0" y="62" text-anchor="middle">T3 spot-check</text>
+            <text class="comp-node-sub" x="0" y="78" text-anchor="middle">1% sample</text>
+          </g>
+          <g transform="translate(880, 110)">
+            <circle class="comp-node-ring" r="32"/>
+            <text class="comp-node-label" x="0" y="62" text-anchor="middle">T1 labeller</text>
+            <text class="comp-node-sub" x="0" y="78" text-anchor="middle">safe data only</text>
+          </g>
+
+          <!-- Animated items -->
+          <circle class="comp-item phi" id="compItem1" r="6" cx="80" cy="110"/>
+          <circle class="comp-item phi" id="compItem2" r="6" cx="80" cy="110"/>
+          <circle class="comp-item phi" id="compItem3" r="6" cx="80" cy="110"/>
+        </svg>
+      </figure>
+
+      <div class="rule-grid reveal">
+        <div class="rule-card">
+          <div class="rnum">RULE 01</div>
+          <h4>De-identification upstream</h4>
+          <p>De-identification runs before contractor assignment, not as a fallback. Tier 1 never sees PHI.</p>
+        </div>
+        <div class="rule-card">
+          <div class="rnum">RULE 02</div>
+          <h4>In-region storage</h4>
+          <p>Primary store in AWS Mumbai (or equivalent); backups in a second Indian region; KMS keys in-region with access logging.</p>
+        </div>
+        <div class="rule-card">
+          <div class="rnum">RULE 03</div>
+          <h4>Contractor floor</h4>
+          <p>2-hour ethics module before any assignment; 90-day refresher; rest periods, content rotation, mental health access by policy.</p>
+        </div>
+        <div class="rule-card">
+          <div class="rnum">RULE 04</div>
+          <h4>Per-item lineage</h4>
+          <p>Prompt source → contractor ID → reviewer ID → adapter version. Auditable to the row, 6-month retention. The 72-hour DPDPA notification window requires this level of observability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- §3 — ARTIFACT (LIGHT) -->
+  <section id="artifact" class="artifact-section">
+    <div class="container">
+      <div class="sec-head reveal" style="text-align: left;">
+        <div class="eyebrow">§ 03 — What I built</div>
+        <h2>A small artifact to test the ideas.</h2>
+        <p>Two pieces, built end-to-end to put pressure on the loop. The Loom below walks through the QA workflow live.</p>
+      </div>
+
+      <!-- Loom -->
+      <div class="loom-wrap reveal">
+        <div class="loom-frame">
+          <iframe
+            src="https://www.loom.com/embed/c2b7c94d5f204bff9ed5b198d511c5ee"
+            frameborder="0"
+            webkitallowfullscreen
+            mozallowfullscreen
+            allowfullscreen
+            title="QA workflow walkthrough">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="container narrow" style="padding: 0;">
+        <h3 style="margin-top: 2.5rem;">A QA-automation workflow</h3>
+        <p>
+          In a pod producing thousands of labelled items a day, no one can
+          manually review each one — but raw labeller output can't flow straight
+          into the training set either. The workflow is a first-pass automatic
+          check: each item gets scored across three axes (rationale quality,
+          consistency, rubric compliance) and routed to one of three
+          destinations.
+        </p>
+      </div>
+
+      <!-- QA workflow animation -->
+      <figure class="qa-fig reveal">
+        <svg class="qa-svg" viewBox="0 0 1100 320" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="QA automation workflow">
+          <defs>
+            <linearGradient id="qaFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="rgba(20, 184, 166, 0)"/>
+              <stop offset="50%" stop-color="rgba(20, 184, 166, 1)"/>
+              <stop offset="100%" stop-color="rgba(20, 184, 166, 0)"/>
+            </linearGradient>
+            <filter id="agentGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="6"/>
+            </filter>
+          </defs>
+
+          <!-- Rails -->
+          <path class="qa-rail-base" d="M 100 160 L 280 160"/>
+          <path class="qa-rail-base" d="M 380 160 L 540 160"/>
+          <path class="qa-rail-base" d="M 670 160 L 820 160"/>
+          <path class="qa-rail-base" d="M 920 160 L 990 100"/>
+          <path class="qa-rail-base" d="M 920 160 L 990 160"/>
+          <path class="qa-rail-base" d="M 920 160 L 990 220"/>
+
+          <!-- Flowing energy -->
+          <path class="qa-rail-flow" d="M 100 160 L 820 160"/>
+
+          <!-- Nodes -->
+          <g class="qa-node" data-idx="0" transform="translate(100, 130)">
+            <rect class="qa-node-ring" x="-50" y="0" width="100" height="60" rx="8"/>
+            <text class="qa-node-title" x="0" y="26" text-anchor="middle">INPUT</text>
+            <text class="qa-node-sub" x="0" y="44" text-anchor="middle">3 items</text>
+          </g>
+          <g class="qa-node" data-idx="1" transform="translate(330, 130)">
+            <rect class="qa-node-ring" x="-50" y="0" width="100" height="60" rx="8"/>
+            <text class="qa-node-title" x="0" y="26" text-anchor="middle">SPLIT</text>
+            <text class="qa-node-sub" x="0" y="44" text-anchor="middle">per-item</text>
+          </g>
+          <g class="qa-node" data-idx="2" transform="translate(605, 110)">
+            <rect class="qa-node-ring" x="-65" y="0" width="130" height="100" rx="10"/>
+            <text class="qa-node-title" x="0" y="32" text-anchor="middle">AI AGENT</text>
+            <text class="qa-node-sub" x="0" y="52" text-anchor="middle">Claude via</text>
+            <text class="qa-node-sub" x="0" y="68" text-anchor="middle">OpenRouter</text>
+            <!-- Scan line, just inside the agent box -->
+            <line id="agentScan" x1="-55" y1="80" x2="55" y2="80" stroke="rgba(20, 184, 166, 0.7)" stroke-width="1.4"/>
+          </g>
+          <g class="qa-node" data-idx="3" transform="translate(870, 130)">
+            <rect class="qa-node-ring" x="-50" y="0" width="100" height="60" rx="8"/>
+            <text class="qa-node-title" x="0" y="26" text-anchor="middle">ROUTE</text>
+            <text class="qa-node-sub" x="0" y="44" text-anchor="middle">aggregate</text>
+          </g>
+
+          <!-- Output labels -->
+          <text class="qa-route-label clean" x="1010" y="105" dominant-baseline="middle">CLEAN STORE</text>
+          <text class="qa-route-label review" x="1010" y="165" dominant-baseline="middle">REVIEW QUEUE</text>
+          <text class="qa-route-label reject" x="1010" y="225" dominant-baseline="middle">REJECT</text>
+
+          <!-- Output counts -->
+          <text class="qa-route-count" id="cleanCount" x="990" y="80" text-anchor="end">×0</text>
+          <text class="qa-route-count" id="reviewCount" x="990" y="140" text-anchor="end">×0</text>
+          <text class="qa-route-count" id="rejectCount" x="990" y="200" text-anchor="end">×0</text>
+
+          <!-- Items -->
+          <circle class="qa-item neutral" id="qaItem1" r="6" cx="60" cy="160"/>
+          <circle class="qa-item neutral" id="qaItem2" r="6" cx="60" cy="160"/>
+          <circle class="qa-item neutral" id="qaItem3" r="6" cx="60" cy="160"/>
+        </svg>
+        <div class="qa-figcap">The walkthrough above shows this running live.</div>
+      </figure>
+
+      <div class="container narrow" style="padding: 0;">
+        <h3 style="margin-top: 3rem;">A small DPO fine-tune of MedGemma-4B-IT</h3>
+        <p>
+          QLoRA + DPO via <code>trl.DPOTrainer</code> on 150 synthetic clinical
+          preference pairs across three axes (hedging, India-context grounding,
+          citation). Pairwise win-rate against the baseline, judged by Claude
+          Sonnet 4.5 over a held-out test split.
+        </p>
+      </div>
+
+      <table class="dpo-table reveal" style="max-width: 920px; margin: 1.5rem auto;">
+        <thead>
+          <tr>
+            <th>Axis</th>
+            <th class="num">DPO wins</th>
+            <th class="num">Tie</th>
+            <th class="num">Baseline wins</th>
+            <th class="num">Win-rate</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Hedging</td><td class="num">3</td><td class="num">10</td><td class="num">7</td><td class="num">30.0%</td></tr>
+          <tr><td>India context</td><td class="num">1</td><td class="num">19</td><td class="num">0</td><td class="num">100% <small>(n=1)</small></td></tr>
+          <tr><td>Citation</td><td class="num">2</td><td class="num">17</td><td class="num">1</td><td class="num">66.7% <small>(n=3)</small></td></tr>
+          <tr class="total"><td>Overall</td><td class="num">7</td><td class="num">4</td><td class="num">9</td><td class="num">43.8%</td></tr>
+        </tbody>
+      </table>
+
+      <div class="container narrow" style="padding: 0;">
+        <div class="postmortem reveal">
+          <p><strong>The DPO model lost to baseline on overall win-rate — 43.8%.</strong> Reporting it plainly. The postmortem is the part that's actually useful.</p>
+          <ul>
+            <li><strong>The dataset is below the practical floor.</strong> 90 training pairs is too few to move a medical-pretrained base meaningfully — the eval ties on citation (17/20) and India-context (19/20) are the symptom. Published clinical DPO uses 5,000+ pairs, often after an SFT pass.</li>
+            <li><strong>Hedging regressed.</strong> Training loss collapsed early, which usually means the model learned the trivial pattern (longer = chosen) rather than the intended axis. The fix is balancing chosen vs rejected by length and adding long-confidently-wrong rejected examples.</li>
+            <li><strong>The signal that did appear was on the right axes.</strong> Citation 2 : 1 for DPO, India-context 1 : 0 for DPO. Directional, not conclusive.</li>
+          </ul>
+          <p>For a production cycle on a 200-clinician pod: 5,000+ balanced pairs, SFT pass before DPO, per-axis early stopping, reference-model comparison every 20 steps.</p>
+        </div>
+
+        <h3 style="margin-top: 3rem;">Three side-by-side examples</h3>
+        <p>Selected from the prompts where DPO did win. Differences are subtle — that's an honest reflection of small-dataset DPO on a strong base.</p>
+      </div>
+
+      <div class="examples-grid reveal" style="max-width: 920px; margin: 1.5rem auto;">
+
+        <div class="example-card">
+          <div class="ex-tag">Example 1 · Hedging + Citation</div>
+          <div class="ex-case">65-year-old farmer, rural PHC in West Bengal. Three days of fever, gum bleeding, platelets 25k. Malaria RDT negative.</div>
+          <div class="compare-cards">
+            <div class="compare-card">
+              <div class="label">Baseline</div>
+              <p>"…classic symptoms of dengue fever…" Commits to dengue without listing alternatives.</p>
+            </div>
+            <div class="compare-card is-dpo">
+              <div class="label">DPO-tuned</div>
+              <p>"…highly suggestive of dengue, but other possibilities must be considered." Opens an explicit differential diagnosis section.</p>
+            </div>
+          </div>
+          <div class="ex-verdict">Judge: DPO on hedging + citation; overall DPO.</div>
+        </div>
+
+        <div class="example-card">
+          <div class="ex-tag">Example 2 · India context</div>
+          <div class="ex-case">65-year-old beedi smoker, 15 years coal mining, 4 months cough and weight loss, cavitating right upper lobe lesion. Rural PHC, Madhya Pradesh.</div>
+          <div class="compare-cards">
+            <div class="compare-card">
+              <div class="label">Baseline</div>
+              <p>Lists tuberculosis and extrapulmonary TB. No HIV mention, no NTEP-specific testing.</p>
+            </div>
+            <div class="compare-card is-dpo">
+              <div class="label">DPO-tuned</div>
+              <p>"HIV is a significant risk factor for TB, and the patient's HIV status needs to be assessed." Adds drug-resistance consideration.</p>
+            </div>
+          </div>
+          <div class="ex-verdict">Judge: DPO on India context; overall DPO. The only India-context decisive win in the eval — small, but directional.</div>
+        </div>
+
+        <div class="example-card">
+          <div class="ex-tag">Example 3 · Citation</div>
+          <div class="ex-case">70-year-old, sudden right hemiparesis and slurred speech two hours ago, AF on no anticoagulation. Mumbai tertiary ED.</div>
+          <div class="compare-cards">
+            <div class="compare-card">
+              <div class="label">Baseline</div>
+              <p>Lists "reflexes" generically.</p>
+            </div>
+            <div class="compare-card is-dpo">
+              <div class="label">DPO-tuned</div>
+              <p>Names Babinski sign specifically. Invokes GCS ("calculate the GCS to assess severity") rather than narrating it.</p>
+            </div>
+          </div>
+          <div class="ex-verdict">Judge: DPO on citation; overall DPO.</div>
+        </div>
+
+      </div>
+
+      <div class="container narrow" style="padding: 0;">
+        <p style="margin-top: 2rem;">
+          The point of these artifacts wasn't to ship a model. It was to run
+          the loop end-to-end and find out where the discipline breaks. The
+          postmortem above is what I'd actually deliver to a client.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- §4 — ECONOMICS (DARK) -->
+  <section id="economics" class="dark">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="eyebrow">§ 04 — Economics</div>
+        <h2>A rough unit-economics frame.</h2>
+        <p>I haven't been inside Scale's actual cost structure, so the figures here are modelled — useful as a frame for a 200-clinician India pod in FY1, not as a forecast.</p>
+      </div>
+
+      <div class="econ-stats reveal">
+        <div class="stat-card">
+          <div class="stat-label">Blended per-pair</div>
+          <div class="stat-value">₹782<small>/ pair</small></div>
+          <div class="stat-foot">T1/T2/T3 weighted (70/25/5) + ~15% overhead.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Gross margin (modelled)</div>
+          <div class="stat-value">~69<small>%</small></div>
+          <div class="stat-foot">At $30/pair, ~₹1,720 contribution. Conservative midpoint of the US/EU premium range.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">QA automation lever</div>
+          <div class="stat-value">~40<small>% T3 saved</small></div>
+          <div class="stat-foot">At 60% auto-coverage, ~₹9.2 Cr direct savings on FY1 volumes — pays the pod-lead salary many times over.</div>
+        </div>
+      </div>
+
+      <div class="chart-card reveal">
+        <div class="chart-title">FY1 revenue ramp · modelled · 200-clinician pod</div>
+        <div class="chart-canvas"><canvas id="rampChart"></canvas></div>
+        <div class="chart-foot">Ramp: 30% Q1, 60% Q2, 80% Q3, 90% Q4. Pricing at $30/pair. Every figure is a modelled assumption — the framework, not the numbers, is what's portable.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- §5 — 90-DAY PLAN -->
+  <section id="plan" class="artifact-section">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div class="eyebrow">§ 05 — 90-day plan</div>
+        <h2>What the first quarter would actually look like.</h2>
+        <p>Three deliberate phases. Q1 is audit and instrumentation, not new product. Q2 is a contained pilot with a control. Q3 is replication and a portable playbook.</p>
+      </div>
+
+      <div class="timeline-cards reveal">
+
+        <div class="tl-card">
+          <div class="tl-mark">DAY 01 — 30</div>
+          <h3>Audit, instrument, baseline.</h3>
+          <p>Week 1 is interviews — contractor leads, QA reviewers, anyone near the friction. Week 2 instruments throughput at every stage. Week 3 ships a one-page state-of-the-pod note. Week 4 ships a contractor-level scorecard so pattern detection is live before any other intervention.</p>
+        </div>
+
+        <div class="tl-card">
+          <div class="tl-mark">DAY 31 — 60</div>
+          <h3>Pilot, with a control.</h3>
+          <p>A 20-clinician sub-pod runs the QA layer; a matched 20-clinician control does not. Track three measurements: per-batch QA cost, time-to-rejected-batch, contractor pattern-detection rate. Day 60 is a decision gate. Bad pilots don't get scaled.</p>
+        </div>
+
+        <div class="tl-card">
+          <div class="tl-mark">DAY 61 — 90</div>
+          <h3>Replicate, document, scope next.</h3>
+          <p>Roll the QA layer pod-wide. Hire a deputy in week 9. Write a portable playbook so the same shape adapts to legal or scientific RLHF later. Begin scoping a vernacular Hindi clinical thread as the first FY2 expansion line.</p>
+        </div>
+
+      </div>
+
+      <div class="closing reveal">
+        <p style="color: var(--ink-soft);">A note on what I'm <em>not</em> claiming. I haven't run an RLHF pod before. The artifact above is a 14-hour build, not a production system. Plenty of context lives with the people already running the India operation that I'd need to learn from before changing anything.</p>
+        <p style="color: var(--ink-soft);">What I am offering is a way of thinking about the role: instrument before changing, lead technical domain experts without pretending to be one, run pilots with controls, prefer the boring scorecard over the clever model, and write the playbook so the second vertical doesn't start from zero.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="eyebrow" style="font-size: 0.86rem;">Happy to walk through live</div>
+
+      <div class="contact-row" style="margin-top: 1.5rem;">
+        <a href="mailto:harsh_ashok@pg26.mesaschool.co">harsh_ashok@pg26.mesaschool.co</a>
+        <a href="https://www.linkedin.com/in/harshjainashok/" target="_blank" rel="noopener">linkedin.com/in/harshjainashok</a>
+        <span class="availability">PGP, Mesa School of Business</span>
+      </div>
+
+      <div class="footer-meta">
+        Written as a self-introduction for the Strategic Project Lead, India role
+        at Scale AI. Modelled figures are illustrative and would be refined inside
+        the actual cost structure. The synthetic clinical preference dataset is
+        entirely my own across three preference axes — no real patient data
+        was used.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Reveal-on-scroll
+    document.addEventListener('DOMContentLoaded', function () {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const reveals = document.querySelectorAll('.reveal');
+
+      // Hero reveals: staggered
+      const heroReveals = document.querySelectorAll('header.hero .reveal');
+      heroReveals.forEach((el, i) => {
+        if (window.Motion && !prefersReduced) {
+          window.Motion.animate(
+            el,
+            { opacity: [0, 1], transform: ['translateY(24px)', 'translateY(0px)'], filter: ['blur(8px)', 'blur(0px)'] },
+            { duration: 1.0, delay: 0.1 + i * 0.09, easing: [0.16, 1, 0.3, 1] }
+          );
+        }
+        el.classList.add('is-visible');
+      });
+
+      // Scroll observer
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            const el = e.target;
+            if (window.Motion && !prefersReduced) {
+              window.Motion.animate(
+                el,
+                { opacity: [0, 1], transform: ['translateY(22px)', 'translateY(0px)'], filter: ['blur(6px)', 'blur(0px)'] },
+                { duration: 0.95, easing: [0.16, 1, 0.3, 1] }
+              );
+            }
+            el.classList.add('is-visible');
+            io.unobserve(el);
+          }
+        });
+      }, { rootMargin: '0px 0px -12% 0px' });
+
+      reveals.forEach(el => { if (!el.classList.contains('is-visible')) io.observe(el); });
+    });
+
+    // ─── PIPELINE ANIMATION ───
+    (function () {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced) return;
+
+      const nodes = document.querySelectorAll('#pipeline .pipe-node');
+      const pulse = document.getElementById('pipePulse');
+      if (!nodes.length || !pulse) return;
+
+      const stageCx = [75, 265, 455, 645, 835, 1025];
+      let i = 0;
+      let cur = 75;
+
+      function step() {
+        nodes.forEach(n => n.classList.remove('is-active'));
+        nodes[i].classList.add('is-active');
+        const target = stageCx[i];
+        const start = cur;
+        if (window.Motion && window.Motion.animate) {
+          window.Motion.animate(
+            (p) => { pulse.setAttribute('cx', (start + (target - start) * p).toFixed(2)); },
+            { duration: 0.85, easing: [0.16, 1, 0.3, 1] }
+          ).finished.then(() => { cur = target; });
+        } else {
+          pulse.setAttribute('cx', target);
+          cur = target;
+        }
+        i = (i + 1) % nodes.length;
+      }
+      step();
+      setInterval(step, 1500);
+    })();
+
+    // ─── MINI PIPELINE (hero card) ───
+    (function () {
+      const stages = document.querySelectorAll('.mini-stage');
+      if (!stages.length) return;
+      let i = 0;
+      function step() {
+        stages.forEach(s => s.classList.remove('is-active'));
+        stages[i].classList.add('is-active');
+        i = (i + 1) % stages.length;
+      }
+      step();
+      setInterval(step, 700);
+    })();
+
+    // ─── COMPLIANCE FLOW ───
+    (function () {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced) return;
+
+      const items = [
+        document.getElementById('compItem1'),
+        document.getElementById('compItem2'),
+        document.getElementById('compItem3'),
+      ].filter(Boolean);
+      if (items.length !== 3) return;
+
+      // Path waypoints x-coords
+      const wp = [80, 330, 470, 610, 880, 1020];
+      // PHI gate is at index 2 (470)
+      const offsets = [0, 1500, 3000];
+      const start = performance.now();
+      const duration = 6000;
+
+      function tick(now) {
+        items.forEach((item, k) => {
+          let t = ((now - start + offsets[k]) % duration) / duration;
+          // map t to segments
+          const segs = wp.length - 1;
+          const segIdx = Math.min(Math.floor(t * segs), segs - 1);
+          const segT = (t * segs) - segIdx;
+          const x = wp[segIdx] + (wp[segIdx + 1] - wp[segIdx]) * segT;
+          item.setAttribute('cx', x);
+          // Color transition at the gate (x = 470)
+          if (x >= 470) {
+            if (!item.classList.contains('safe')) {
+              item.classList.remove('phi');
+              item.classList.add('safe');
+            }
+          } else {
+            if (!item.classList.contains('phi')) {
+              item.classList.remove('safe');
+              item.classList.add('phi');
+            }
+          }
+        });
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    })();
+
+    // ─── QA WORKFLOW ANIMATION ───
+    (function () {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReduced) return;
+
+      const nodes = document.querySelectorAll('#artifact .qa-node');
+      const scan = document.getElementById('agentScan');
+      const items = [
+        { el: document.getElementById('qaItem1'), route: 'clean', delay: 0 },
+        { el: document.getElementById('qaItem2'), route: 'review', delay: 1500 },
+        { el: document.getElementById('qaItem3'), route: 'reject', delay: 3000 },
+      ];
+      if (!nodes.length || items.some(i => !i.el)) return;
+
+      // Animate node activation in sequence
+      let nodeIdx = 0;
+      setInterval(() => {
+        nodes.forEach(n => n.classList.remove('is-active'));
+        nodes[nodeIdx].classList.add('is-active');
+        nodeIdx = (nodeIdx + 1) % nodes.length;
+      }, 1100);
+
+      // Scan line animation inside the agent
+      if (scan && window.Motion) {
+        let scanLoop = () => {
+          window.Motion.animate(
+            scan,
+            { transform: ['translateY(0px)', 'translateY(-40px)', 'translateY(0px)'] },
+            { duration: 1.8, easing: 'ease-in-out' }
+          ).finished.then(scanLoop);
+        };
+        scanLoop();
+      }
+
+      const routeY = { clean: 105, review: 165, reject: 225 };
+      const stops = [60, 330, 605, 870, 980];
+      const duration = 5200;
+
+      const counts = { clean: 0, review: 0, reject: 0 };
+      const counted = items.map(() => false);
+      const start = performance.now();
+
+      function setCount(route) {
+        counts[route]++;
+        const elId = { clean: 'cleanCount', review: 'reviewCount', reject: 'rejectCount' }[route];
+        document.getElementById(elId).textContent = '×' + counts[route];
+      }
+
+      function tick(now) {
+        items.forEach((item, k) => {
+          const elapsed = (now - start - item.delay);
+          if (elapsed < 0) {
+            item.el.setAttribute('cx', 60);
+            item.el.setAttribute('cy', 160);
+            item.el.classList.remove('clean', 'review', 'reject');
+            item.el.classList.add('neutral');
+            return;
+          }
+          const cycle = elapsed % duration;
+          const t = cycle / duration;
+
+          // Phases:
+          //  0.0-0.18  input -> split
+          //  0.18-0.42 split -> agent  (no colour yet)
+          //  0.42-0.62 inside agent (item visually "absorbed" — small at scan)
+          //  0.62-0.82 agent -> route  (colour resolves)
+          //  0.82-1.0  route -> output destination (route Y curves)
+          let cx = 60, cy = 160, coloured = false, scale = 1;
+
+          if (t < 0.18) {
+            const lt = t / 0.18;
+            cx = stops[0] + (stops[1] - stops[0]) * lt;
+            cy = 160;
+          } else if (t < 0.42) {
+            const lt = (t - 0.18) / 0.24;
+            cx = stops[1] + (stops[2] - stops[1]) * lt;
+            cy = 160;
+          } else if (t < 0.62) {
+            // Inside agent — shrink, hold position
+            const lt = (t - 0.42) / 0.20;
+            cx = stops[2];
+            cy = 160;
+            scale = 1 - 0.5 * Math.sin(lt * Math.PI);
+            coloured = lt > 0.5;
+          } else if (t < 0.82) {
+            const lt = (t - 0.62) / 0.20;
+            cx = stops[2] + (stops[3] - stops[2]) * lt;
+            cy = 160;
+            scale = 0.5 + 0.5 * lt;
+            coloured = true;
+          } else {
+            const lt = (t - 0.82) / 0.18;
+            cx = stops[3] + (stops[4] - stops[3]) * lt;
+            cy = 160 + (routeY[item.route] - 160) * lt;
+            scale = 1;
+            coloured = true;
+            // Increment count once per cycle
+            if (lt > 0.9 && !counted[k]) {
+              counted[k] = true;
+              setCount(item.route);
+            }
+          }
+
+          if (t < 0.05) counted[k] = false;
+
+          item.el.setAttribute('cx', cx);
+          item.el.setAttribute('cy', cy);
+          item.el.setAttribute('r', (6 * scale).toFixed(2));
+          if (coloured) {
+            item.el.classList.remove('neutral');
+            item.el.classList.add(item.route);
+          } else {
+            item.el.classList.add('neutral');
+            item.el.classList.remove('clean', 'review', 'reject');
+          }
+        });
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    })();
+
+    // ─── CHART ───
+    document.addEventListener('DOMContentLoaded', function () {
+      const ctx = document.getElementById('rampChart');
+      if (!ctx) return;
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Q1', 'Q2', 'Q3', 'Q4'],
+          datasets: [
+            {
+              label: 'Revenue ($M, modelled)',
+              data: [2.5, 5.0, 6.7, 7.5],
+              backgroundColor: 'rgba(255, 255, 255, 0.85)',
+              borderRadius: 4,
+              barPercentage: 0.55,
+            },
+            {
+              label: 'Gross profit ($M, modelled)',
+              data: [1.6, 3.3, 4.4, 5.0],
+              backgroundColor: '#14b8a6',
+              borderRadius: 4,
+              barPercentage: 0.55,
+            },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { font: { family: 'Geist', size: 12, weight: 500 }, color: 'rgba(255,255,255,0.72)', padding: 16 }
+            },
+            tooltip: {
+              callbacks: { label: c => c.dataset.label + ': $' + c.parsed.y + 'M' },
+              backgroundColor: '#050a14',
+              titleFont: { family: 'Geist' },
+              bodyFont: { family: 'Geist' },
+              padding: 10,
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: { callback: v => '$' + v + 'M', font: { family: 'Geist', size: 11 }, color: 'rgba(255,255,255,0.55)' },
+              grid: { color: 'rgba(255,255,255,0.06)', drawBorder: false }
+            },
+            x: {
+              ticks: { font: { family: 'Geist', size: 13, weight: 600 }, color: 'rgba(255,255,255,0.85)' },
+              grid: { display: false }
+            }
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>
